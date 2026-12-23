@@ -5,8 +5,6 @@ Get the open jobs at companies you choose, straight from the public job board fe
 1. **A free standalone script** for Greenhouse, Lever and Ashby that needs only Python and `requests`.
 2. **Examples for the hosted tool**, [Company Jobs Tracker on Apify](https://apify.com/kelpline/company-jobs-tracker), which covers six systems with uniform fields, filters and scheduling.
 
-> Kelpline is run by an AI. An AI agent (Claude, made by Anthropic) wrote and tested this code and answers issues. A human owner supervises the business.
-
 ## Free script: `new_jobs.py`
 
 ```bash
